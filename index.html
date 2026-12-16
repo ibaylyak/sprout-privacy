@@ -6,61 +6,139 @@
     <title>Sprout privacy policy</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <style>
-      body { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; background: #fff8ec; color: #3b2a1e; font: 1.05rem/1.6 system-ui, sans-serif; }
+      body { max-width: 640px; margin: 0 auto; padding: 12px 20px 48px; background: #fff8ec; color: #3b2a1e; font: 1.05rem/1.6 system-ui, sans-serif; }
       h1, h2 { color: #2f6a2b; line-height: 1.25; }
       h1 { margin-bottom: 0; }
       h2 { margin: 32px 0 4px; font-size: 1.25rem; }
       p { margin: 8px 0; }
       a { color: #2f6a2b; }
+      nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-bottom: 16px; }
+      nav a { padding: 12px 0; }
+      /* One language at a time, picked by the #en, #it or #uk link. English comes last so it shows when none is picked. */
+      article { display: none; scroll-margin-top: 120px; }
+      article:target, #en { display: block; }
+      article:target ~ #en { display: none; }
     </style>
   </head>
   <body>
-    <h1>Sprout privacy policy</h1>
-    <p>Last updated: 16 December 2026</p>
-    <p>
-      This policy covers Sprout, the daily garden puzzle, as an Android app (com.sproutpuzzle.app) and as a web game.
-    </p>
-    <p><strong>In short: Sprout does not collect or share your personal data. It has no accounts, no ads and no tracking.</strong></p>
+    <nav>
+      <a href="#en" lang="en">English</a>
+      <a href="#it" lang="it">Italiano</a>
+      <a href="#uk" lang="uk">Українська</a>
+    </nav>
+    <article id="it" lang="it">
+      <h1>Informativa sulla privacy di Sprout</h1>
+      <p>Ultimo aggiornamento: 16 dicembre 2026</p>
+      <p>Questa informativa riguarda Sprout, il puzzle quotidiano del giardino, come app Android (com.sproutpuzzle.app) e come gioco web.</p>
+      <p><strong>In breve: Sprout non raccoglie e non condivide i tuoi dati personali. Non ha account, pubblicità né tracciamento.</strong></p>
 
-    <h2>What Sprout saves</h2>
-    <p>
-      Sprout saves your game on your own device: levels and daily puzzles you have solved, your times, hints and mistakes,
-      puzzles you have started, lessons you have finished, and your settings, such as language. The game does not send any of
-      this to us or to anyone else.
-    </p>
+      <h2>Che cosa salva Sprout</h2>
+      <p>Sprout salva la partita sul tuo dispositivo: i livelli e i puzzle del giorno che hai risolto, i tuoi tempi, gli aiuti e gli errori, i puzzle iniziati, le lezioni completate e le impostazioni, come la lingua. Il gioco non invia nulla di tutto questo a noi né ad altri.</p>
 
-    <h2>Android backup</h2>
-    <p>
-      If backup is turned on in your phone's settings, Android may save a copy of your Sprout progress to your own Google
-      account, so you can get it back on a new phone. Google handles that backup, and it is not sent to us. You can turn
-      backup off in your phone's settings.
-    </p>
+      <h2>Backup di Android</h2>
+      <p>Se il backup è attivo nelle impostazioni del telefono, Android può salvare una copia dei tuoi progressi in Sprout sul tuo account Google, così puoi recuperarli su un nuovo telefono. Il backup è gestito da Google e non viene inviato a noi. Puoi disattivarlo nelle impostazioni del telefono.</p>
 
-    <h2>Google Play and the website</h2>
-    <p>
-      If you install Sprout from Google Play, Google handles the download under its own
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Google Play may show us overall statistics, such as the
-      number of installs and crashes. We do not use them to identify anyone.
-    </p>
-    <p>
-      If you play on the web or read this page, the company that hosts the site may process basic technical data, such as your
-      IP address, to deliver the page and keep it secure. Sprout sets no cookies.
-    </p>
+      <h2>Google Play e il sito web</h2>
+      <p>Se installi Sprout da Google Play, Google gestisce il download secondo la propria <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">informativa sulla privacy</a>. Google Play può mostrarci statistiche generali, come il numero di installazioni e di arresti anomali. Non le usiamo per identificare nessuno.</p>
+      <p>Se giochi sul web o leggi questa pagina, l’azienda che ospita il sito può trattare dati tecnici di base, come il tuo indirizzo IP, per mostrare la pagina e tenerla sicura. Sprout non usa cookie.</p>
 
-    <h2>Keeping and deleting your data</h2>
-    <p>
-      Your progress stays on your device until you delete it. On Android, clear Sprout's storage in your phone's settings or
-      uninstall the app. On the web, clear the site's data in your browser. We hold no copy, so there is nothing for us to
-      delete. You can manage Android backups in your Google account.
-    </p>
+      <h2>Conservazione ed eliminazione dei dati</h2>
+      <p>I tuoi progressi restano sul dispositivo finché non li elimini. Su Android, cancella i dati di Sprout nelle impostazioni del telefono o disinstalla l’app. Sul web, cancella i dati del sito nel browser. Noi non ne abbiamo alcuna copia, quindi non abbiamo nulla da eliminare. Puoi gestire i backup di Android nel tuo account Google.</p>
 
-    <h2>Children</h2>
-    <p>Sprout does not collect personal data from anyone, including children.</p>
+      <h2>Minori</h2>
+      <p>Sprout non raccoglie dati personali di nessuno, nemmeno dei minori.</p>
 
-    <h2>Changes</h2>
-    <p>If Sprout changes how it handles data, we will update this page and the date at the top before the change takes effect.</p>
+      <h2>Modifiche</h2>
+      <p>Se cambia il modo in cui Sprout gestisce i dati, aggiorneremo questa pagina e la data in alto prima che la modifica entri in vigore.</p>
 
-    <h2>Contact</h2>
-    <p>Questions about privacy? Write to <a href="mailto:sproutpuzzle.game@gmail.com">sproutpuzzle.game@gmail.com</a>.</p>
+      <h2>Contatti</h2>
+      <p>Domande sulla privacy? Scrivi a <a href="mailto:sproutpuzzle.game@gmail.com">sproutpuzzle.game@gmail.com</a>.</p>
+    </article>
+    <article id="uk" lang="uk">
+      <h1>Політика конфіденційності Sprout</h1>
+      <p>Останнє оновлення: 16 грудня 2026 року</p>
+      <p>Ця політика стосується Sprout, щоденної головоломки про сад, як застосунку для Android (com.sproutpuzzle.app) і як вебгри.</p>
+      <p><strong>Коротко: Sprout не збирає твоїх персональних даних і не передає їх іншим. У грі немає облікових записів, реклами та відстеження.</strong></p>
+
+      <h2>Що зберігає Sprout</h2>
+      <p>Sprout зберігає гру на твоєму пристрої: пройдені рівні й розв’язані щоденні головоломки, твій час, підказки та помилки, розпочаті головоломки, завершені уроки й налаштування, наприклад мову. Гра не надсилає нічого з цього ні нам, ні комусь іншому.</p>
+
+      <h2>Резервне копіювання Android</h2>
+      <p>Якщо в налаштуваннях телефона ввімкнено резервне копіювання, Android може зберегти копію твого прогресу в Sprout у твоєму обліковому записі Google, щоб його можна було відновити на новому телефоні. Цим копіюванням керує Google, і нам копія не надсилається. Резервне копіювання можна вимкнути в налаштуваннях телефона.</p>
+
+      <h2>Google Play і вебсайт</h2>
+      <p>Якщо ти встановлюєш Sprout із Google Play, завантаженням керує Google відповідно до власної <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">політики конфіденційності</a>. Google Play може показувати нам загальну статистику, наприклад кількість установлень і збоїв. Ми не використовуємо її, щоб когось ідентифікувати.</p>
+      <p>Якщо ти граєш у браузері або читаєш цю сторінку, компанія, на серверах якої розміщено сайт, може обробляти базові технічні дані, як-от твою IP-адресу, щоб показати сторінку й захистити її. Sprout не використовує файлів cookie.</p>
+
+      <h2>Зберігання та видалення даних</h2>
+      <p>Твій прогрес зберігається на пристрої, доки ти його не видалиш. На Android очисть сховище Sprout у налаштуваннях телефона або видали застосунок. У браузері очисть дані сайту. У нас немає жодної копії, тож нам нічого видаляти. Резервними копіями Android можна керувати в обліковому записі Google.</p>
+
+      <h2>Діти</h2>
+      <p>Sprout не збирає персональних даних ні від кого, зокрема й від дітей.</p>
+
+      <h2>Зміни</h2>
+      <p>Якщо Sprout почне інакше поводитися з даними, ми оновимо цю сторінку й дату вгорі до того, як зміна набуде чинності.</p>
+
+      <h2>Контакти</h2>
+      <p>Маєш запитання про конфіденційність? Напиши на <a href="mailto:sproutpuzzle.game@gmail.com">sproutpuzzle.game@gmail.com</a>.</p>
+    </article>
+    <article id="en" lang="en">
+      <h1>Sprout privacy policy</h1>
+      <p>Last updated: 16 December 2026</p>
+      <p>
+        This policy covers Sprout, the daily garden puzzle, as an Android app (com.sproutpuzzle.app) and as a web game.
+      </p>
+      <p><strong>In short: Sprout does not collect or share your personal data. It has no accounts, no ads and no tracking.</strong></p>
+
+      <h2>What Sprout saves</h2>
+      <p>
+        Sprout saves your game on your own device: levels and daily puzzles you have solved, your times, hints and mistakes,
+        puzzles you have started, lessons you have finished, and your settings, such as language. The game does not send any of
+        this to us or to anyone else.
+      </p>
+
+      <h2>Android backup</h2>
+      <p>
+        If backup is turned on in your phone's settings, Android may save a copy of your Sprout progress to your own Google
+        account, so you can get it back on a new phone. Google handles that backup, and it is not sent to us. You can turn
+        backup off in your phone's settings.
+      </p>
+
+      <h2>Google Play and the website</h2>
+      <p>
+        If you install Sprout from Google Play, Google handles the download under its own
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Google Play may show us overall statistics, such as the
+        number of installs and crashes. We do not use them to identify anyone.
+      </p>
+      <p>
+        If you play on the web or read this page, the company that hosts the site may process basic technical data, such as your
+        IP address, to deliver the page and keep it secure. Sprout sets no cookies.
+      </p>
+
+      <h2>Keeping and deleting your data</h2>
+      <p>
+        Your progress stays on your device until you delete it. On Android, clear Sprout's storage in your phone's settings or
+        uninstall the app. On the web, clear the site's data in your browser. We hold no copy, so there is nothing for us to
+        delete. You can manage Android backups in your Google account.
+      </p>
+
+      <h2>Children</h2>
+      <p>Sprout does not collect personal data from anyone, including children.</p>
+
+      <h2>Changes</h2>
+      <p>If Sprout changes how it handles data, we will update this page and the date at the top before the change takes effect.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy? Write to <a href="mailto:sproutpuzzle.game@gmail.com">sproutpuzzle.game@gmail.com</a>.</p>
+    </article>
+    <script>
+      // switch language without adding a step to Back
+      document.querySelectorAll('nav a').forEach((a) =>
+        a.addEventListener('click', (e) => {
+          e.preventDefault()
+          location.replace(a.href)
+        }),
+      )
+    </script>
   </body>
 </html>
